@@ -4,7 +4,7 @@ import { FaShopify } from "react-icons/fa6";
 
 const Sidebar = () => {
   return (
-    <div className="fixed top-0 left-0 h-screen w-[350px] bg-white shadow-lg overflow-y-auto  ">
+    <div className="relative top-0 left-0 h-screen w-[350px] bg-white shadow-lg  pt-8 pl-6 ">
       {/* logo */}
       <section className="flex gap-2">
         <div>

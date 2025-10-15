@@ -1,7 +1,7 @@
 import { CiSearch } from "react-icons/ci";
 const Header = () => {
   return (
-    <div className=" flex  justify-between items-center fixed top-0 right-0  w-[1000px]">
+    <div className=" flex  justify-between items-center sticky top-0 right-0  pt-8 px-10  ">
       {/* nav */}
 
       {/* search */}

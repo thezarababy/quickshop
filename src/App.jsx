@@ -4,7 +4,7 @@ import HomeLayout from "./layout/HomeLayout";
 
 const App = () => {
   return (
-    <div className="flex ">
+    <div className="flex w-full ">
       <Sidebar />
       <HomeLayout />
     </div>
